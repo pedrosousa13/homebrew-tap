@@ -1,2 +1,5 @@
 # homebrew-tap
-Homebrew tap for onda
+
+```bash
+brew install --cask pedrosousa13/tap/barista
+```
