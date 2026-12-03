@@ -1,6 +1,6 @@
 cask "scrunch" do
-  version "0.1.0"
-  sha256 "f0cf2a58acb97f548f3328f71f6e88c34019f30a2c66c7e8ffad4f3630918cc2"
+  version "0.1.1"
+  sha256 "e1109ba0ec018529d3a06f0445b7684fef2305cdf5fc59c68ad09ad1f80d9627"
 
   url "https://github.com/pedrosousa13/scrunch/releases/download/v#{version}/Scrunch-#{version}.dmg"
   name "Scrunch"
@@ -9,6 +9,9 @@ cask "scrunch" do
 
   depends_on arch: :arm64
   depends_on macos: :tahoe
+
+  # Sparkle updates the app in place (#4), so brew upgrade leaves it alone.
+  auto_updates true
 
   app "Scrunch.app"
 
