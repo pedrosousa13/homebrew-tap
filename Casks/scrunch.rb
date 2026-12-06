@@ -1,6 +1,6 @@
 cask "scrunch" do
-  version "0.1.2"
-  sha256 "bd3247a041d4e3ec89670e5fd2502b3923f518839775dec8e482a4eb61a1aeea"
+  version "0.2.0"
+  sha256 "d232d53fa0bc70ad2bab968574a7f6fa4b870c588d59be0cddf47ae9ca8c0fb7"
 
   url "https://github.com/pedrosousa13/scrunch/releases/download/v#{version}/Scrunch-#{version}.dmg"
   name "Scrunch"
